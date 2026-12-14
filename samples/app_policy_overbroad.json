@@ -1,0 +1,4 @@
+{"Version":"2012-10-17","Statement":[
+ {"Sid":"S3All","Effect":"Allow","Action":["s3:*"],"Resource":"*"},
+ {"Sid":"Pass","Effect":"Allow","Action":["iam:PassRole"],"Resource":"*"},
+ {"Sid":"Secrets","Effect":"Allow","Action":["secretsmanager:GetSecretValue"],"Resource":"*"}]}
