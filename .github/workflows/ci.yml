@@ -11,5 +11,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pytest
-      - run: pytest -q
+      - run: python -m pytest -q
       - run: python -m iam_analyzer.cli samples/app_policy_scoped.json
